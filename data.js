@@ -4,7 +4,7 @@ window.DASH_DATA = {
   "through": "29.11.2026",
   "available": true
  },
- "generated_at": "30.11.2026 11:54",
+ "generated_at": "30.11.2026 14:24",
  "period": {
   "from": "01.11.2026",
   "to": "30.11.2026"
@@ -14,92 +14,92 @@ window.DASH_DATA = {
   "to": "30.11.2025"
  },
  "totals": {
-  "pt": 2017,
-  "clients": 1122,
-  "pt_clients": 522,
-  "studio": 1182,
-  "real": 5144439.7,
+  "pt": 2044,
+  "clients": 1152,
+  "pt_clients": 524,
+  "studio": 1200,
+  "real": 5235108.7,
   "real_plan": 5630000,
-  "real_pct": 91,
+  "real_pct": 93,
   "prev": 5010367.22,
-  "delta_pct": 2.7,
-  "st": 564,
+  "delta_pct": 4.5,
+  "st": 618,
   "st_plan": 742,
-  "st_pct": 76,
-  "st_sales": 106,
-  "st_sales_pct": 19,
-  "forecast_real": 5359185.94,
-  "forecast_pct": 95.2
+  "st_pct": 83,
+  "st_sales": 107,
+  "st_sales_pct": 17,
+  "forecast_real": 5384177.82,
+  "forecast_pct": 95.6
  },
  "departments": [
   {
    "name": "ТЗ",
-   "pt": 1483,
-   "clients": 510,
-   "pt_clients": 358,
+   "pt": 1504,
+   "clients": 512,
+   "pt_clients": 359,
    "studio": 351,
-   "real": 3053910.0,
+   "real": 3093278.0,
    "real_plan": 2950000,
-   "real_pct": 104,
+   "real_pct": 105,
    "prev": 2574916.42,
-   "delta_pct": 18.6,
-   "st": 157,
+   "delta_pct": 20.1,
+   "st": 153,
    "st_plan": 220,
-   "st_pct": 71,
-   "st_sales": 45,
-   "st_sales_pct": 29,
-   "forecast_real": 3186039.62,
-   "forecast_pct": 108.0
+   "st_pct": 70,
+   "st_sales": 41,
+   "st_sales_pct": 27,
+   "forecast_real": 3188814.62,
+   "forecast_pct": 108.1
   },
   {
    "name": "ГП",
-   "pt": 369,
-   "clients": 266,
+   "pt": 371,
+   "clients": 267,
    "pt_clients": 121,
-   "studio": 214,
-   "real": 863433.75,
+   "studio": 227,
+   "real": 875473.75,
    "real_plan": 1200000,
-   "real_pct": 72,
+   "real_pct": 73,
    "prev": 1207335.25,
-   "delta_pct": -28.5,
-   "st": 91,
+   "delta_pct": -27.5,
+   "st": 92,
    "st_plan": 105,
-   "st_pct": 87,
-   "st_sales": 25,
-   "st_sales_pct": 27,
-   "forecast_real": 889234.62,
-   "forecast_pct": 74.1
+   "st_pct": 88,
+   "st_sales": 26,
+   "st_sales_pct": 28,
+   "forecast_real": 890284.62,
+   "forecast_pct": 74.2
   },
   {
    "name": "БК",
-   "pt": 50,
-   "clients": 42,
-   "pt_clients": 21,
-   "studio": 104,
-   "real": 135203.0,
+   "pt": 53,
+   "clients": 43,
+   "pt_clients": 22,
+   "studio": 108,
+   "real": 143383.0,
    "real_plan": 300000,
-   "real_pct": 45,
+   "real_pct": 48,
    "prev": 135923.75,
-   "delta_pct": -0.5,
-   "st": 27,
+   "delta_pct": 5.5,
+   "st": 28,
    "st_plan": 40,
-   "st_pct": 68,
-   "st_sales": 3,
-   "st_sales_pct": 11,
-   "forecast_real": 140369.38,
-   "forecast_pct": 46.8
+   "st_pct": 70,
+   "st_sales": 4,
+   "st_sales_pct": 14,
+   "forecast_real": 148174.38,
+   "forecast_pct": 49.4
   },
   {
    "name": "ДЦ",
    "pt": 57,
    "clients": 123,
    "pt_clients": 15,
-   "studio": 513,
-   "real": 407022.95,
+   "studio": 514,
+   "real": 407673.95,
    "real_plan": 310000,
-   "real_pct": 131,
+   "real_pct": 132,
    "prev": 305275.8,
-   "delta_pct": 33.3,
+   "delta_pct": 33.5,
    "st": 2,
    "st_plan": 12,
    "st_pct": 17,
@@ -130,34 +130,34 @@ window.DASH_DATA = {
   {
    "name": "Массаж",
    "pt": 0,
-   "clients": 160,
+   "clients": 215,
    "pt_clients": 0,
    "studio": 0,
-   "real": 461860.0,
+   "real": 490840.0,
    "real_plan": 570000,
-   "real_pct": 81,
+   "real_pct": 86,
    "prev": 522193.5,
-   "delta_pct": -11.6,
-   "st": 83,
+   "delta_pct": -6.0,
+   "st": 139,
    "st_plan": 90,
-   "st_pct": 92,
-   "st_sales": 11,
-   "st_sales_pct": 13,
-   "massage_hours": 200.5,
-   "forecast_real": 477478.12,
-   "forecast_pct": 83.8
+   "st_pct": 154,
+   "st_sales": 14,
+   "st_sales_pct": 10,
+   "massage_hours": 213.5,
+   "forecast_real": 490840.0,
+   "forecast_pct": 86.1
   },
   {
    "name": "СМ",
-   "pt": 58,
-   "clients": 237,
-   "pt_clients": 56,
+   "pt": 59,
+   "clients": 238,
+   "pt_clients": 57,
    "studio": 0,
-   "real": 71860.0,
+   "real": 73310.0,
    "real_plan": 100000,
-   "real_pct": 72,
+   "real_pct": 73,
    "prev": 72222.5,
-   "delta_pct": -0.5,
+   "delta_pct": 1.5,
    "st": 204,
    "st_plan": 275,
    "st_pct": 74,
@@ -181,7 +181,7 @@ window.DASH_DATA = {
     "name": "Камалетдинова Ю. В.",
     "st": 14,
     "sales": 6,
-    "pt": 68,
+    "pt": 69,
     "studio": 0,
     "sales_pct": 43
    },
@@ -189,7 +189,7 @@ window.DASH_DATA = {
     "name": "Миндиярова Д. Х.",
     "st": 13,
     "sales": 5,
-    "pt": 60,
+    "pt": 61,
     "studio": 0,
     "sales_pct": 38
    },
@@ -208,6 +208,14 @@ window.DASH_DATA = {
     "pt": 27,
     "studio": 0,
     "sales_pct": 30
+   },
+   {
+    "name": "Сафутдинова А. А.",
+    "st": 10,
+    "sales": 1,
+    "pt": 12,
+    "studio": 0,
+    "sales_pct": 10
    },
    {
     "name": "Чичканова И. С.",
@@ -229,23 +237,15 @@ window.DASH_DATA = {
     "name": "Айгильдина А. Е.",
     "st": 8,
     "sales": 2,
-    "pt": 45,
+    "pt": 47,
     "studio": 0,
     "sales_pct": 25
-   },
-   {
-    "name": "Сафутдинова А. А.",
-    "st": 8,
-    "sales": 1,
-    "pt": 12,
-    "studio": 0,
-    "sales_pct": 12
    },
    {
     "name": "Нечаева Е. В.",
     "st": 6,
     "sales": 2,
-    "pt": 121,
+    "pt": 122,
     "studio": 0,
     "sales_pct": 33
    },
@@ -253,7 +253,7 @@ window.DASH_DATA = {
     "name": "Сахаува Э. Л.",
     "st": 6,
     "sales": 1,
-    "pt": 0,
+    "pt": 1,
     "studio": 0,
     "sales_pct": 17
    },
@@ -269,17 +269,9 @@ window.DASH_DATA = {
     "name": "Пономарева Е. А.",
     "st": 5,
     "sales": 1,
-    "pt": 77,
+    "pt": 79,
     "studio": 0,
     "sales_pct": 20
-   },
-   {
-    "name": "Исхакова Ю. С.",
-    "st": 4,
-    "sales": 3,
-    "pt": 84,
-    "studio": 0,
-    "sales_pct": 75
    },
    {
     "name": "Егорова Е. Д.",
@@ -293,7 +285,7 @@ window.DASH_DATA = {
     "name": "Зайнуллина Д. И.",
     "st": 4,
     "sales": 2,
-    "pt": 56,
+    "pt": 57,
     "studio": 0,
     "sales_pct": 50
    },
@@ -309,7 +301,7 @@ window.DASH_DATA = {
     "name": "Герасимов В. В.",
     "st": 2,
     "sales": 2,
-    "pt": 115,
+    "pt": 116,
     "studio": 0,
     "sales_pct": 100
    },
@@ -325,7 +317,7 @@ window.DASH_DATA = {
     "name": "Рассказов С. А.",
     "st": 2,
     "sales": 2,
-    "pt": 87,
+    "pt": 93,
     "studio": 0,
     "sales_pct": 100
    },
@@ -333,7 +325,7 @@ window.DASH_DATA = {
     "name": "Донгузов Р. А.",
     "st": 2,
     "sales": 1,
-    "pt": 41,
+    "pt": 42,
     "studio": 0,
     "sales_pct": 50
    },
@@ -341,16 +333,8 @@ window.DASH_DATA = {
     "name": "Иванов В. Ю.",
     "st": 2,
     "sales": 1,
-    "pt": 76,
+    "pt": 77,
     "studio": 0,
-    "sales_pct": 50
-   },
-   {
-    "name": "Салихов Т. С.",
-    "st": 2,
-    "sales": 1,
-    "pt": 51,
-    "studio": 42.0,
     "sales_pct": 50
    },
    {
@@ -365,7 +349,7 @@ window.DASH_DATA = {
     "name": "Зорина М. П.",
     "st": 2,
     "sales": 0,
-    "pt": 18,
+    "pt": 20,
     "studio": 1.0,
     "sales_pct": 0
    },
@@ -392,6 +376,22 @@ window.DASH_DATA = {
     "pt": 0,
     "studio": 0,
     "sales_pct": 0
+   },
+   {
+    "name": "Исхакова Ю. С.",
+    "st": 0,
+    "sales": 0,
+    "pt": 84,
+    "studio": 0,
+    "sales_pct": null
+   },
+   {
+    "name": "Салихов Т. С.",
+    "st": 0,
+    "sales": 0,
+    "pt": 52,
+    "studio": 42.0,
+    "sales_pct": null
    },
    {
     "name": "Михляев Д. И.",
@@ -432,14 +432,14 @@ window.DASH_DATA = {
     "st": 17,
     "sales": 3,
     "pt": 0,
-    "studio": 2.0,
+    "studio": 5.0,
     "sales_pct": 18
    },
    {
     "name": "Исангужина Э. Р.",
     "st": 11,
     "sales": 3,
-    "pt": 39,
+    "pt": 40,
     "studio": 0,
     "sales_pct": 27
    },
@@ -463,9 +463,17 @@ window.DASH_DATA = {
     "name": "Муратшина Л. К.",
     "st": 6,
     "sales": 3,
-    "pt": 62,
+    "pt": 63,
     "studio": 30.0,
     "sales_pct": 50
+   },
+   {
+    "name": "Зорина М. П.",
+    "st": 5,
+    "sales": 2,
+    "pt": 18,
+    "studio": 49.0,
+    "sales_pct": 40
    },
    {
     "name": "Куцакова Д. А.",
@@ -482,14 +490,6 @@ window.DASH_DATA = {
     "pt": 10,
     "studio": 0,
     "sales_pct": 20
-   },
-   {
-    "name": "Зорина М. П.",
-    "st": 4,
-    "sales": 1,
-    "pt": 18,
-    "studio": 46.0,
-    "sales_pct": 25
    },
    {
     "name": "Савельева А. А.",
@@ -552,7 +552,7 @@ window.DASH_DATA = {
     "st": 2,
     "sales": 0,
     "pt": 13,
-    "studio": 2.0,
+    "studio": 8.0,
     "sales_pct": 0
    },
    {
@@ -608,7 +608,7 @@ window.DASH_DATA = {
     "st": 0,
     "sales": 0,
     "pt": 20,
-    "studio": 0,
+    "studio": 1.0,
     "sales_pct": null
    },
    {
@@ -681,7 +681,7 @@ window.DASH_DATA = {
     "name": "Роев П. Г.",
     "st": 4,
     "sales": 2,
-    "pt": 29,
+    "pt": 30,
     "studio": 0,
     "sales_pct": 50
    },
@@ -702,6 +702,14 @@ window.DASH_DATA = {
     "sales_pct": 0
    },
    {
+    "name": "Габдуллин Я. И.",
+    "st": 1,
+    "sales": 1,
+    "pt": 2,
+    "studio": 16.0,
+    "sales_pct": 100
+   },
+   {
     "name": "Акобян К. А.",
     "st": 1,
     "sales": 0,
@@ -715,14 +723,6 @@ window.DASH_DATA = {
     "sales": 0,
     "pt": 0,
     "studio": 47.0,
-    "sales_pct": null
-   },
-   {
-    "name": "Габдуллин Я. И.",
-    "st": 0,
-    "sales": 0,
-    "pt": 0,
-    "studio": 12.0,
     "sales_pct": null
    }
   ],
@@ -804,7 +804,7 @@ window.DASH_DATA = {
     "st": 0,
     "sales": 0,
     "pt": 0,
-    "studio": 23.0,
+    "studio": 24.0,
     "sales_pct": null
    },
    {
@@ -851,7 +851,7 @@ window.DASH_DATA = {
   "Массаж": [
    {
     "name": "Зарытова Г. Р.",
-    "st": 40,
+    "st": 41,
     "sales": 5,
     "pt": 0,
     "studio": 0,
@@ -859,13 +859,31 @@ window.DASH_DATA = {
     "sales_pct": 12
    },
    {
+    "name": "Яшина Я. Е.",
+    "st": 31,
+    "sales": 0,
+    "pt": 0,
+    "studio": 0,
+    "massage_hours": 8.0,
+    "sales_pct": 0
+   },
+   {
+    "name": "Рагульковский М. М.",
+    "st": 26,
+    "sales": 2,
+    "pt": 0,
+    "studio": 0,
+    "massage_hours": 25.0,
+    "sales_pct": 8
+   },
+   {
     "name": "Гасимов Р. Р.",
     "st": 24,
-    "sales": 4,
+    "sales": 5,
     "pt": 0,
     "studio": 0,
     "massage_hours": 97.0,
-    "sales_pct": 17
+    "sales_pct": 21
    },
    {
     "name": "Гильметдинова Г. Р.",
@@ -884,24 +902,6 @@ window.DASH_DATA = {
     "studio": 0,
     "massage_hours": 4.0,
     "sales_pct": 0
-   },
-   {
-    "name": "Рагульковский М. М.",
-    "st": 2,
-    "sales": 0,
-    "pt": 0,
-    "studio": 0,
-    "massage_hours": 17.0,
-    "sales_pct": 0
-   },
-   {
-    "name": "Яшина Я. Е.",
-    "st": 0,
-    "sales": 0,
-    "pt": 0,
-    "studio": 0,
-    "massage_hours": 3.0,
-    "sales_pct": null
    }
   ],
   "СМ": [
@@ -949,7 +949,7 @@ window.DASH_DATA = {
     "name": "Хамидуллина Н. Х.",
     "st": 17,
     "sales": 3,
-    "pt": 4,
+    "pt": 5,
     "studio": 0,
     "sales_pct": 18
    }
